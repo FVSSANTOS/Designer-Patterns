@@ -107,23 +107,7 @@ com.fvss.designerpatterns
 │
 ```
 
-com.fvss.designerpatterns
-│
-├── controller
-│   └── PedidoController.java
-│
-├── model
-│   ├── Pedido.java
-│   └── ItemPedido.java
-│
-├── service
-│   ├── PedidoService.java
-│   └── pagamento
-│       ├── PagamentoStrategy.java
-│       ├── PagamentoFactory.java
-│       ├── PixPagamento.java
-│       ├── CartaoPagamento.java
-│       └── BoletoPagamento.java
+
 
 ````
 
